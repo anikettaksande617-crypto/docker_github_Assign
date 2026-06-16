@@ -1,0 +1,19 @@
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Docker
+*.log
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
